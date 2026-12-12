@@ -10,6 +10,7 @@ an AI coding tool for Arduino.
 | [`ModulinoProjects/`](ModulinoProjects/) | Projects built with Modulino modules connected over Qwiic |
 | [`AIProjects/`](AIProjects/) | Projects that use AI with Arduino |
 | [`GameMode/`](GameMode/) | Gaming on the UNO Q / VENTUNO Q: game mode script and a Modulino arcade app |
+| [`RetroArcade/`](RetroArcade/) | Retro-style launcher for the games installed on the machine (app-menu games, Steam, ROMs via RetroArch) |
 
 ### ModulinoProjects
 
@@ -41,6 +42,12 @@ Most projects come in two versions:
 |---|---|
 | [board-setup](GameMode/board-setup/) | `gamemode.sh`: game mode on/off for the board's Linux (CPU at full speed, App Lab app paused), cloud-gaming shortcuts (GeForce NOW, Xbox Cloud Gaming for Fortnite etc.), optional Minecraft Java launcher. |
 | [ModulinoArcadeApp](GameMode/ModulinoArcadeApp/) · [import zip](GameMode/AppLabImports/) | App Lab app: Reaction and Simon games with Modulino Buttons + Buzzer on the LED matrix, high scores in the browser. |
+
+### RetroArcade
+
+| Project | What it does |
+|---|---|
+| [RetroArcade](RetroArcade/) | Neon arcade menu for the games installed on this machine (board desktop or PC): app-menu games, Steam, ROMs via RetroArch, your own. Controller, keyboard or mouse; favourites and recent; uses GameMode when present. |
 
 ## Getting started
 
