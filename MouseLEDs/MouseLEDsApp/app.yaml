@@ -1,0 +1,6 @@
+name: Mouse LEDs
+icon: 🖱️
+description: Left click lights LED 1, middle click LED 2, right click LED 3, scrolling flashes LED 2. The mouse is read by mouse_to_leds.py on the board.
+ports:
+  - 8770
+bricks: []
