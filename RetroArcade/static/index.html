@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retro Arcade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="crt">
+    <header>
+      <h1>RETRO<span>ARCADE</span></h1>
+      <input id="search" placeholder="SEARCH…" autocomplete="off">
+      <button id="rescan" title="Look for games again (R)">⟳ RESCAN</button>
+    </header>
+    <nav id="filters"></nav>
+    <main id="grid"></main>
+    <p id="empty" hidden></p>
+    <footer>
+      <span><kbd>◀▶▲▼</kbd> MOVE</span>
+      <span><kbd>ENTER</kbd>/<kbd>A</kbd> PLAY</span>
+      <span><kbd>F</kbd>/<kbd>Y</kbd> FAVOURITE</span>
+      <span><kbd>TAB</kbd>/<kbd>LB RB</kbd> SYSTEM</span>
+      <span><kbd>/</kbd> SEARCH</span>
+      <span id="pad" class="dim">NO CONTROLLER</span>
+      <span id="count" class="dim"></span>
+    </footer>
+  </div>
+
+  <div id="playing" hidden>
+    <div class="box">
+      <p class="blink">NOW PLAYING</p>
+      <h2 id="playing-name"></h2>
+      <p id="playing-time" class="dim"></p>
+      <button id="stop">■ STOP GAME</button>
+      <p class="dim small">Quit the game normally to come back here.</p>
+    </div>
+  </div>
+
+  <div id="toast" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

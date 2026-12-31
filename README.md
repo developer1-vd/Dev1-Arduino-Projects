@@ -9,6 +9,9 @@ an AI coding tool for Arduino.
 |---|---|
 | [`ModulinoProjects/`](ModulinoProjects/) | Projects built with Modulino modules connected over Qwiic |
 | [`AIProjects/`](AIProjects/) | Projects that use AI with Arduino |
+| [`GameMode/`](GameMode/) | Gaming on the UNO Q / VENTUNO Q: game mode script and a Modulino arcade app |
+| [`RetroArcade/`](RetroArcade/) | Retro-style launcher for the games installed on the machine (app-menu games, Steam, ROMs via RetroArch) |
+| [`MouseLEDs/`](MouseLEDs/) | UNO Q + ELEGOO Power MB V2: a USB mouse controls 3 LEDs on a breadboard (clicks toggle, scroll flashes) |
 
 ### ModulinoProjects
 
@@ -33,6 +36,25 @@ Most projects come in two versions:
 |---|---|
 | [ArduinoClaudeStudio](AIProjects/ArduinoClaudeStudio/) | A local WebUI for writing Arduino code with Claude Code: editor, compile and upload, serial monitor, and a Claude chat that can write, fix, upload and test code on your board. Runs on your computer (sketches via `arduino-cli`) or directly on the UNO Q / VENTUNO Q (App Lab apps via App Lab's engine). |
 | [ArduinoClaudeStudioApp](AIProjects/ArduinoClaudeStudioApp/) · [import zip](AIProjects/AppLabImports/) | Claude Studio as an App Lab app: import it, press Run, and code the board's sketch with Claude from your browser. Flash changes with Stop + Run in App Lab. |
+
+### GameMode
+
+| Project | What it does |
+|---|---|
+| [board-setup](GameMode/board-setup/) | `gamemode.sh`: game mode on/off for the board's Linux (CPU at full speed, App Lab app paused), cloud-gaming shortcuts (GeForce NOW, Xbox Cloud Gaming for Fortnite etc.), optional Minecraft Java launcher. |
+| [ModulinoArcadeApp](GameMode/ModulinoArcadeApp/) · [import zip](GameMode/AppLabImports/) | App Lab app: Reaction and Simon games with Modulino Buttons + Buzzer on the LED matrix, high scores in the browser. |
+
+### RetroArcade
+
+| Project | What it does |
+|---|---|
+| [RetroArcade](RetroArcade/) | Neon arcade menu for the games installed on this machine (board desktop or PC): app-menu games, Steam, ROMs via RetroArch, your own. Controller, keyboard or mouse; favourites and recent; uses GameMode when present. |
+
+### MouseLEDs
+
+| Project | What it does |
+|---|---|
+| [MouseLEDs](MouseLEDs/) · [import zip](MouseLEDs/MouseLEDsApp.zip) | A USB mouse on the UNO Q controls 3 breadboard LEDs: left click → LED 1, middle → LED 2, right → LED 3, scroll flashes LED 2. Wiring for the ELEGOO Power MB V2, an App Lab app, and a mouse reader that starts at power-on. |
 
 ## Getting started
 
