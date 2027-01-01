@@ -40,6 +40,17 @@ your wiring, it's the module's limit.
 
 ## Wiring
 
+![Wiring diagram: UNO Q 5V and GND to the breadboard rails from the Power MB V2; D2, D3 and D4 through 220 Ω resistors to three LEDs whose short legs go to the – rail; mouse on the UNO Q's USB-C through an OTG adapter](wiring.svg)
+
+[Full-size PNG](wiring.png). The UNO Q is drawn from Arduino's official
+pinout, top view with the USB-C port at the top: **5V** and **GND** are on the
+left edge (power header), **D2, D3, D4** near the bottom of the right edge
+(digital header). Where the LEDs sit on the breadboard doesn't matter, only
+which pin goes to which LED (D2 → LED 1, D3 → LED 2, D4 → LED 3).
+
+<details>
+<summary>Text version of the diagram</summary>
+
 ```
                      ELEGOO BREADBOARD
    ┌──────────────────────────────────────────────────────────────┐
@@ -56,6 +67,8 @@ your wiring, it's the module's limit.
    UNO Q GND pin ── black wire ─►  – rail (GND)
    UNO Q USB-C   ── OTG adapter ─► USB mouse
 ```
+
+</details>
 
 Step by step:
 
@@ -146,4 +159,5 @@ press its buttons; it only controls these LEDs.
 | `MouseLEDsApp/python/main.py` | Receives mouse events on port 8770, passes them to the sketch; test page |
 | `board/mouse_to_leds.py` | Reads the mouse on the board's Linux (no extra packages needed) |
 | `board/install.sh` | Starts the mouse reader automatically at power-on |
+| `wiring.svg`, `wiring.png` | Wiring diagram (`tools/make_wiring.py` regenerates the SVG) |
 | `tests/` | Mouse reader tests: `python3 -m unittest discover tests` |
