@@ -42,9 +42,11 @@ your wiring, it's the module's limit.
 
 ![Wiring diagram: UNO Q 5V and GND to the breadboard rails from the Power MB V2; D2, D3 and D4 through 220 Ω resistors to three LEDs whose short legs go to the – rail; mouse on the UNO Q's USB-C through an OTG adapter](wiring.svg)
 
-[Full-size PNG](wiring.png). In the picture LED 3 is on the left so the
-wires don't cross: where the LEDs sit doesn't matter, only which pin goes to
-which LED (D2 → LED 1, D3 → LED 2, D4 → LED 3).
+[Full-size PNG](wiring.png). The UNO Q is drawn from Arduino's official
+pinout, top view with the USB-C port at the top: **5V** and **GND** are on the
+left edge (power header), **D2, D3, D4** near the bottom of the right edge
+(digital header). Where the LEDs sit on the breadboard doesn't matter, only
+which pin goes to which LED (D2 → LED 1, D3 → LED 2, D4 → LED 3).
 
 <details>
 <summary>Text version of the diagram</summary>
